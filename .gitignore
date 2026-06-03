@@ -1,0 +1,20 @@
+# Frontend ignores
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env*.local
+
+# Backend ignores
+backend/.env
+backend/server_cache*.json
+backend/latest_export*.xlsx
+backend/debug_log.txt
+backend/output.txt
+**/__pycache__/
+**/*.pyc
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
