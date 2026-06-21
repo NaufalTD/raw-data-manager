@@ -34,8 +34,8 @@ interface DashboardProps {
     data: any;
 }
 
-const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#06b6d4'];
-const PIE_COLORS = ['#3b82f6', '#60a5fa', '#93c5fd', '#bfdbfe', '#dbeafe'];
+const COLORS = ['#00AFF0', '#fbbf24', '#10b981', '#ef4444', '#8b5cf6', '#06b6d4'];
+const PIE_COLORS = ['#00AFF0', '#38bdf8', '#fbbf24', '#f59e0b', '#93c5fd'];
 
 export function Dashboard({ data }: DashboardProps) {
     if (!data) return null;
@@ -302,7 +302,7 @@ export function Dashboard({ data }: DashboardProps) {
                     <div className="glass-card p-8 rounded-2xl animate-in">
                         <div className="mb-6 flex items-center gap-2">
                             <h3 className="text-lg font-bold text-slate-900">Time Analysis</h3>
-                            <span className="text-xs bg-indigo-50 text-indigo-600 px-2 py-1 rounded-md border border-indigo-100 font-semibold">Accumulated</span>
+                            <span className="text-xs bg-blue-50 text-blue-600 px-2 py-1 rounded-md border border-blue-100 font-semibold">Accumulated</span>
                         </div>
 
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -589,10 +589,10 @@ export function Dashboard({ data }: DashboardProps) {
 
                     <div className="glass-card p-6 rounded-2xl hover:shadow-md transition-shadow">
                         <div className="flex items-center justify-between mb-4">
-                            <div className="p-2 bg-purple-50 text-purple-600 rounded-lg">
+                            <div className="p-2 bg-amber-50 text-amber-600 rounded-lg">
                                 <TrendingUp className="w-6 h-6" />
                             </div>
-                            <span className="text-xs font-bold text-indigo-600 flex items-center bg-indigo-50 px-2 py-1 rounded-full">
+                            <span className="text-xs font-bold text-amber-600 flex items-center bg-amber-50 px-2 py-1 rounded-full">
                                 Avg
                             </span>
                         </div>

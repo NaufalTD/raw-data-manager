@@ -99,7 +99,7 @@ export function FileUpload({ onUploadSuccess }: FileUploadProps) {
                         className={cn(
                             "px-6 py-2 rounded-lg text-sm font-semibold transition-all duration-200",
                             uploadType === 'standard'
-                                ? "bg-white text-indigo-600 shadow-sm ring-1 ring-black/5"
+                                ? "bg-white text-blue-600 shadow-sm ring-1 ring-black/5"
                                 : "text-slate-500 hover:text-slate-700 hover:bg-slate-200"
                         )}
                     >
@@ -110,7 +110,7 @@ export function FileUpload({ onUploadSuccess }: FileUploadProps) {
                         className={cn(
                             "px-6 py-2 rounded-lg text-sm font-semibold transition-all duration-200",
                             uploadType === 'ticketing'
-                                ? "bg-white text-indigo-600 shadow-sm ring-1 ring-black/5"
+                                ? "bg-white text-blue-600 shadow-sm ring-1 ring-black/5"
                                 : "text-slate-500 hover:text-slate-700 hover:bg-slate-200"
                         )}
                     >
@@ -124,7 +124,7 @@ export function FileUpload({ onUploadSuccess }: FileUploadProps) {
                     "relative rounded-2xl p-16 text-center transition-all duration-300 ease-out transform",
                     "border-2 border-dashed backdrop-blur-sm",
                     isDragging
-                        ? "border-indigo-500 bg-gradient-to-br from-indigo-50/90 to-purple-50/90 scale-105 shadow-2xl"
+                        ? "border-blue-500 bg-gradient-to-br from-blue-50/90 to-amber-50/90 scale-105 shadow-2xl"
                         : "border-slate-200 bg-white/60 hover:bg-white/80 hover:border-slate-300 hover:shadow-xl",
                     isUploading && "opacity-60 pointer-events-none",
                     success && "border-green-400 bg-gradient-to-br from-green-50/90 to-emerald-50/90"

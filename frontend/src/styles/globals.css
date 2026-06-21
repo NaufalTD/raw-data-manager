@@ -4,9 +4,9 @@
 
 @layer base {
     :root {
-        --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        --gradient-primary: linear-gradient(135deg, #00AFF0 0%, #FFED00 100%);
+        --gradient-secondary: linear-gradient(135deg, #38bdf8 0%, #fbbf24 100%);
+        --gradient-success: linear-gradient(135deg, #10b981 0%, #34d399 100%);
         --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.04);
         --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
         --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
@@ -18,7 +18,7 @@
     }
 
     body {
-        @apply bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 text-slate-900;
+        @apply bg-gradient-to-br from-[#f0f9ff]/40 via-slate-50 to-[#fef9c3]/20 text-slate-900;
         font-feature-settings: "rlig" 1, "calt" 1;
     }
 }
@@ -76,7 +76,7 @@
         inset: 0;
         border-radius: 1rem;
         padding: 2px;
-        background: linear-gradient(135deg, #667eea, #764ba2);
+        background: linear-gradient(135deg, #00AFF0, #FFED00);
         -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
         -webkit-mask-composite: xor;
         mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
